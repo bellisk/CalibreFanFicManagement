@@ -27,8 +27,8 @@ dependencies = [
     "requests-toolbelt==1.0.0",
     "requests==2.33.0",
     "six==1.17.0",
-    "soupsieve==2.8.4",
-    "urllib3==2.7.0",
+    "soupsieve==4.0",
+    "urllib3==2.8.0",
     "webencodings==0.5.1",
 ]
 
