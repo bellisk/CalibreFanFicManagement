@@ -42,7 +42,7 @@ dev = ["black", "flake8", "isort", "pytest", "pytest-cov"]
 [tool.isort]
 profile = "black"
 sections = "FUTURE,STDLIB,THIRDPARTY,FIRSTPARTY,LOCALFOLDER"
-known_first_party = "ao3, calibre"
+known_first_party = "ao3, calibre_utils"
 
 [tool.black]
 line-length = 88
