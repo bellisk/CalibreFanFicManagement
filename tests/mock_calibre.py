@@ -1,6 +1,6 @@
 from random import randint
 
-from calibre import CalibreHelper
+from calibre_utils import CalibreHelper
 
 
 class MockCalibreHelper(CalibreHelper):
