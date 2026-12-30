@@ -6,7 +6,7 @@ from os.path import isdir, join
 
 import ao3.utils
 from ao3 import AO3
-from calibre import (
+from calibre_utils import (
     CalibreException,
     CalibreHelper,
 )

@@ -1,21 +1,20 @@
 [project]
 name = "CalibreFanFicManagement"
-version = "0.2.2"
+version = "0.2.3"
 description = "A tool to automatically download fics from AO3"
 authors = [{name = "Rae Knowler"}]
 requires-python = ">=3.14"
 classifiers = []
 dependencies = [
-    "ao3@git+https://github.com/bellisk/ao3.git@v2.1.0",
-    "calibre-helpers@git+https://github.com/bellisk/CalibreHelpers.git@0.1.1",
     "Brotli==1.2.0",
-    "FanFicFare==4.59.0",
+    "FanFicFare==4.63.0",
+    "ao3@git+https://github.com/bellisk/ao3.git@v2.1.0",
     "beautifulsoup4==4.13.4",
     "browser-cookie3==0.20.1",
-    "certifi==2026.6.17",
+    "calibre-helpers@git+https://github.com/bellisk/CalibreHelpers.git@0.2.0",
+    "certifi==2026.10.23",
     "chardet==4.0.0",
     "charset-normalizer==3.3.2",
-    "FanFicFare==4.59.0",
     "html2text==2020.1.16",
     "html5lib==1.1",
     "idna==3.15",

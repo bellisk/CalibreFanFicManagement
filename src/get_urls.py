@@ -4,7 +4,7 @@ import sys
 from datetime import datetime
 from json import JSONDecodeError
 
-from fanficfare.geturls import get_urls_from_imap
+from fanficfare.geturls import GetURLs
 
 from ao3 import AO3
 from src.ao3_utils import (
@@ -160,7 +160,8 @@ def get_urls_for_source(source, options, oldest_dates_per_source):
 
     if source == SOURCE_IMAP:
         mark_read = not options.email_leave_unread
-        return get_urls_from_imap(
+        geturls = GetURLs()
+        return geturls.get_urls_from_imap(
             srv=options.email_server,
             user=options.email_user,
             passwd=options.email_password,
